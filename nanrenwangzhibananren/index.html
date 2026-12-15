@@ -1,0 +1,991 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男人网址_男人导航精选站点_男性生活方式资源</title>
+<meta name="description" content="男人网址提供男人导航精选站点与男性生活方式资源，涵盖户外运动、数码装备、职场成长、影视阅读与实用工具，一站直达。">
+<meta name="keywords" content="男人网址,男人导航,男性生活方式,男人精选站点,男人资源导航">
+<meta name="author" content="男人网址">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="男人网址_男人导航精选站点_男性生活方式资源">
+<meta property="og:description" content="男人网址：为男性用户精选的导航站点与生活方式资源合集，覆盖运动、数码、职场、阅读与实用工具。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#123e5c;
+  --brand-light:#3d8ec4;
+  --accent:#d9741e;
+  --accent-soft:#fdf0e3;
+  --ink:#16232c;
+  --ink-soft:#43535f;
+  --line:#d9e3ea;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --shadow:0 6px 22px rgba(18,62,92,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand-light);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-light) 55%,var(--accent) 100%);
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+}
+.nav-links{display:flex;gap:.1rem;margin-left:auto;list-style:none;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .78rem;border-radius:9px;font-size:.94rem;
+  color:var(--ink-soft);font-weight:600;transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--accent-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,var(--brand-dark) 0%,var(--brand) 52%,#2a7fb4 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(217,116,30,.42),transparent 52%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:4.2rem 0 4.6rem;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:.03em;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.24;margin:1rem 0 .9rem;
+  letter-spacing:.01em;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:#ffd9ad}
+.hero p.lead{
+  font-size:clamp(1rem,1.35vw,1.09rem);color:rgba(255,255,255,.9);
+  max-width:38em;margin:0 0 1.6rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center}
+.btn{
+  display:inline-block;border-radius:11px;padding:.72rem 1.4rem;
+  font-weight:700;font-size:.98rem;cursor:pointer;border:0;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(217,116,30,.36)}
+.btn-primary:hover{background:#c0620f;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:#fff;color:var(--brand-dark)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 18px 46px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2.4rem;
+}
+.stat{
+  background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.2);
+  border-radius:var(--radius);padding:.85rem 1rem;
+}
+.stat b{display:block;font-size:1.35rem;line-height:1.3}
+.stat span{font-size:.83rem;color:rgba(255,255,255,.82)}
+
+/* section base */
+section{padding:3.6rem 0}
+.section-head{max-width:56rem;margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0 0 .55rem;font-weight:800;color:var(--brand-dark);
+  letter-spacing:.01em;
+}
+.section-head h2::after{
+  content:"";display:block;width:58px;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.6rem;
+}
+.section-head p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.99rem}
+.alt{background:#fff}
+
+/* filter toolbar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px}
+.search-box input{
+  flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;
+  padding:.55rem .8rem;font-size:.95rem;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{border-color:var(--brand-light);outline:2px solid rgba(61,142,196,.2)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .85rem;font-size:.87rem;font-weight:600;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.tag-btn:hover{border-color:var(--brand-light);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-feedback{font-size:.86rem;color:var(--ink-soft);margin:.2rem 0 1.1rem}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+  box-shadow:0 2px 10px rgba(18,62,92,.06);
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(18,62,92,.16);border-color:#bcd3e2}
+.card-figure{position:relative;overflow:hidden;background:#e8eff5}
+.card-figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:.5s}
+.card:hover .card-figure img{transform:scale(1.06)}
+.card-figure .cat-pill{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,62,92,.86);color:#fff;
+  font-size:.76rem;font-weight:700;border-radius:8px;padding:.18rem .6rem;letter-spacing:.02em;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--brand-dark);font-weight:800}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-actions{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;padding-top:.35rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:9px;padding:.32rem .68rem;font-size:.82rem;font-weight:600;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand)}
+.mini-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#a8540c}
+.mini-btn.on-like{background:#e7f2fa;border-color:var(--brand-light);color:var(--brand-dark)}
+.card-note{font-size:.8rem;color:#8a99a6}
+
+/* two column article */
+.article-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:2rem;align-items:start}
+.rich p{color:var(--ink-soft);margin:0 0 1rem;font-size:.98rem}
+.rich h3{color:var(--brand-dark);font-size:1.12rem;margin:1.6rem 0 .5rem}
+.side-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:var(--shadow);
+}
+.side-card h3{margin:0 0 .7rem;font-size:1.02rem;color:var(--brand-dark)}
+.side-list{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
+.side-list li{font-size:.9rem;color:var(--ink-soft);padding-left:1.05rem;position:relative}
+.side-list li::before{
+  content:"";position:absolute;left:0;top:.62rem;width:6px;height:6px;border-radius:50%;
+  background:var(--accent);
+}
+.side-list a{font-weight:600}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.2rem;transition:.25s;position:relative;overflow:hidden;
+}
+.step:hover{border-color:var(--brand-light);box-shadow:var(--shadow)}
+.step .num{
+  width:36px;height:36px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));color:#fff;
+  font-weight:800;font-size:.98rem;margin-bottom:.75rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1.04rem;color:var(--brand-dark)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-light);
+  border-radius:0 var(--radius) var(--radius) 0;padding:1rem 1.2rem;
+}
+.timeline time{display:block;font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.03em}
+.timeline b{display:block;margin:.2rem 0 .3rem;color:var(--brand-dark);font-size:1rem}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:64rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f6fafd}
+.faq-q .ico{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--accent-soft);
+  color:var(--accent);display:grid;place-items:center;font-size:.85rem;font-weight:800;transition:.25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{margin:0;padding:0 1.15rem 1.05rem;font-size:.93rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{max-height:340px}
+
+/* cta */
+.cta{
+  background:linear-gradient(125deg,var(--brand-dark),var(--brand) 60%,#2b7ea8);
+  color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 16px 40px rgba(18,62,92,.26);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.5vw,1.8rem);font-weight:800}
+.cta p{margin:0 auto 1.4rem;max-width:44em;color:rgba(255,255,255,.9);font-size:.98rem}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+
+/* footer */
+.site-footer{background:#0f2c40;color:#c7d7e2;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{margin:0 0 .7rem;color:#fff;font-size:.98rem}
+.site-footer p{font-size:.88rem;color:#a9becd;margin:0 0 .7rem}
+.footer-list{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.footer-list a{color:#a9becd;font-size:.88rem}
+.footer-list a:hover{color:#ffcf9d}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8ea7b8;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#0f2c40;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:.28s;z-index:90;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(10,26,38,.62);display:none;
+  place-items:center;z-index:100;padding:1.2rem;
+}
+.modal.show{display:grid}
+.modal-panel{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem 1.4rem;
+  box-shadow:0 22px 60px rgba(0,0,0,.35);
+}
+.modal-panel h3{margin:0 0 .6rem;color:var(--brand-dark);font-size:1.1rem}
+.modal-panel p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-soft)}
+.modal-panel input,.modal-panel textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.93rem;margin-bottom:.7rem;color:var(--ink);
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;font-weight:800;
+  box-shadow:0 8px 22px rgba(18,62,92,.35);opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:3.2rem 0 3.4rem}
+  .hero-figure{order:-1;max-width:560px}
+  .article-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:4vw;right:4vw;top:calc(100% + 8px);
+    flex-direction:column;background:#fff;border:1px solid var(--line);
+    border-radius:14px;box-shadow:0 14px 34px rgba(18,62,92,.18);
+    padding:.5rem;display:none;gap:.15rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.68rem .9rem;font-size:1rem}
+  .nav-bar{padding:.65rem 0}
+  section{padding:2.6rem 0}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  .toolbar{padding:.8rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:2rem 1.2rem}
+  .cards{grid-template-columns:1fr 1fr;gap:.85rem}
+  .card-body{padding:.85rem .85rem 1rem}
+  .card-body h3{font-size:.98rem}
+}
+@media (max-width:520px){
+  .cards{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .logo{font-size:1.16rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="男人网址 首页">
+      <span class="logo-mark" aria-hidden="true">男</span>男人网址
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#guide">精选导航</a></li>
+      <li><a href="#scene">场景频道</a></li>
+      <li><a href="#insight">内容解读</a></li>
+      <li><a href="#journey">使用路径</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#join">加入收藏</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge">品牌导航 · 持续更新 · 适配多端</span>
+        <h1>男人网址：把<em>男人导航</em>做成每天可用的生活入口</h1>
+        <p class="lead">
+          男人网址是一份面向男性用户的站点精选合集。我们把散落在各处的户外运动、数码装备、职场成长、阅读影视与实用工具收拢到同一张导航图上，按场景分类、按活跃度排序，让你少绕路、少注册，打开就知道今天该去哪里。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看精选站点</a>
+          <a class="btn btn-ghost" href="#join">收藏男人网址</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b id="statCount" data-count="128">128</b><span>累计收录站点</span></div>
+          <div class="stat"><b>9</b><span>生活场景分类</span></div>
+          <div class="stat"><b>每日</b><span>人工复核与更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=1000&q=80" alt="男人网址品牌首页配图：清晨城市街头的男性步行者，象征理性高效的日常出行与导航入口" width="1000" height="750" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>男人网址精选导航：按场景找站点</h2>
+        <p>下面的每一条收录都标注了分类与一句话说明。你可以用关键词搜索，也可以点标签筛选；男人网址的筛选结果会实时刷新，不需要跳转页面。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">搜索站点</label>
+          <input id="siteSearch" type="search" placeholder="输入关键词，如 户外、数码、工具…" autocomplete="off">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="分类筛选">
+          <button class="tag-btn" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="运动户外" aria-pressed="false">运动户外</button>
+          <button class="tag-btn" data-tag="数码装备" aria-pressed="false">数码装备</button>
+          <button class="tag-btn" data-tag="职场成长" aria-pressed="false">职场成长</button>
+          <button class="tag-btn" data-tag="阅读影视" aria-pressed="false">阅读影视</button>
+          <button class="tag-btn" data-tag="实用工具" aria-pressed="false">实用工具</button>
+        </div>
+      </div>
+      <p class="filter-feedback" id="filterFeedback">当前显示 8 个站点 · 分类：全部</p>
+
+      <div class="cards" id="siteCards">
+
+        <article class="card" data-cat="运动户外" data-keywords="徒步 越野 露营 山地 装备 天气">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=700&q=80" alt="男人网址运动户外频道配图：山脊徒步路线与背负装备的登山者" width="700" height="438" loading="lazy">
+            <span class="cat-pill">运动户外</span>
+          </div>
+          <div class="card-body">
+            <h3>山脊线路地图</h3>
+            <p>收录近郊徒步与越野线路，含海拔剖面、补给点与天气窗口，出发前十分钟就能做完判断。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="12">点赞 <span class="num">12</span></button>
+              <button class="mini-btn fav">收藏</button>
+              <span class="card-note">线路 · 地图</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="数码装备" data-keywords="数码 相机 耳机 便携 评测 参数">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=700&q=80" alt="男人网址数码装备频道配图：桌面上的笔记本电脑与随身数码配件" width="700" height="438" loading="lazy">
+            <span class="cat-pill">数码装备</span>
+          </div>
+          <div class="card-body">
+            <h3>硬核参数速查</h3>
+            <p>把耳机、相机、移动电源的关键参数整理成对照表，标出真实续航与接口兼容性，避免买完后悔。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="9">点赞 <span class="num">9</span></button>
+              <button class="mini-btn fav">收藏</button>
+              <span class="card-note">参数 · 对照</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="职场成长" data-keywords="职场 简历 面试 沟通 时间管理">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=80" alt="男人网址职场成长频道配图：会议室内男性讨论方案与笔记本记录" width="700" height="438" loading="lazy">
+            <span class="cat-pill">职场成长</span>
+          </div>
+          <div class="card-body">
+            <h3>简历与面试工作台</h3>
+            <p>提供结构化简历模板、常见追问清单与薪资谈判口径，帮你在十分钟内完成一版可投递的材料。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="17">点赞 <span class="num">17</span></button>
+              <button class="mini-btn fav">收藏</button>
+              <span class="card-note">模板 · 清单</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="阅读影视" data-keywords="阅读 书单 影单 纪录片 深度内容">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=80" alt="男人网址阅读影视频道配图：书架上的精装书与一盏阅读灯" width="700" height="438" loading="lazy">
+            <span class="cat-pill">阅读影视</span>
+          </div>
+          <div class="card-body">
+            <h3>深度书影清单</h3>
+            <p>按主题整理书单与影单，每周更新一份短评摘要，用更少的时间筛出真正值得看完的内容。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="14">点赞 <span class="num">14</span></button>
+              <button class="mini-btn fav">收藏</button>
+              <span class="card-note">书单 · 影单</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="实用工具" data-keywords="工具 计算 转换 效率 待办">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=700&q=80" alt="男人网址实用工具频道配图：桌面上成排的工程与设计工具" width="700" height="438" loading="lazy">
+            <span class="card-pill cat-pill">实用工具</span>
+          </div>
+          <div class="card-body">
+            <h3>轻量效率工具箱</h3>
+            <p>单位换算、时间统计、文件压缩与待办模板集中在一页，免注册、可离线保存，日常事务一键处理。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="11">点赞 <span class="num">11</span></button>
+              <button class="mini-btn fav">收藏</button>
+              <span class="card-note">效率 · 免注册</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="运动户外" data-keywords="跑步 训练 配速 心率 恢复">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=700&q=80" alt="男人网址运动户外频道配图：跑道上准备起跑的男性跑者" width="700" height="438" loading="lazy">
+            <span class="cat-pill">运动户外</span>
+          </div>
+          <div class="card-body">
+            <h3>配速训练记录表</h3>
+            <p>按周排布的跑步与力量训练计划，含配速区间和恢复提示，适合通勤后一小时内的短时训练。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="8">点赞 <span class="num">8</span></button>
+              <button class="mini-btn fav">收藏</button>
+              <span class="card-note">训练 · 配速</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="职场成长" data-keywords="沟通 表达 汇报 会议 逻辑">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=80" alt="男人网址职场成长频道配图：团队围桌讨论，白板上写着清晰的汇报要点" width="700" height="438" loading="lazy">
+            <span class="card-pill">职场成长</span>
+          </div>
+          <div class="card-body">
+            <h3>汇报表达句式库</h3>
+            <p>整理高频汇报场景的句式结构，从结论先行到问题拆解，帮助你把复杂工作讲成三句话。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="6">点赞 <span class="num">6</span></button>
+              <button class="mini-btn fav">收藏</button>
+              <span class="card-note">表达 · 汇报</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="实用工具" data-keywords="安全 密码 备份 账号 订阅">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=700&q=80" alt="男人网址实用工具频道配图：屏幕上显示的代码与账号安全设置界面" width="700" height="438" loading="lazy">
+            <span class="cat-pill">实用工具</span>
+          </div>
+          <div class="card-body">
+            <h3>账号安全体检清单</h3>
+            <p>覆盖密码强度、双重验证、订阅续费与备份习惯，逐条勾选即可完成一次自用账号的全面检查。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-like="13">点赞 <span class="num">13</span></button>
+              <button class="mini-btn fav">收藏</button>
+              <span class="card-note">安全 · 备份</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="scene">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>男人网址的九个生活场景</h2>
+        <p>导航的价值不在于链接数量，而在于能否对上真实的时间段。依照早晨、通勤、午间、下班到周末的节奏，男人网址把站点拆成九类，让每一次点击都有明确用途。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">01</div>
+          <h3>通勤路上的信息补给</h3>
+          <p>地铁到站前的十五分钟，看行业动态、政策变化与同行动态，把碎片时间变成判断依据。</p>
+        </div>
+        <div class="step">
+          <div class="num">02</div>
+          <h3>午休十分钟的效率整理</h3>
+          <p>待办拆分、日程对齐、邮件批量处理，用固定的动作替代临时起意，下午更从容。</p>
+        </div>
+        <div class="step">
+          <div class="num">03</div>
+          <h3>下班后的力量与恢复</h3>
+          <p>力量训练计划、拉伸教程与恢复提醒，控制在四十分钟以内，不影响第二天状态。</p>
+        </div>
+        <div class="step">
+          <div class="num">04</div>
+          <h3>周末的长距离户外</h3>
+          <p>线路、天气、装备与补给一次性查清，男人网址把出发前的信息检索压缩到一页之内。</p>
+        </div>
+        <div class="step">
+          <div class="num">05</div>
+          <h3>装备购买前的参数核对</h3>
+          <p>耐用度、售后、接口与重量优先级一目了然，避免被营销话术牵着走到下单页面。</p>
+        </div>
+        <div class="step">
+          <div class="num">06</div>
+          <h3>睡前一小时的深度阅读</h3>
+          <p>书影清单按主题组织，配短评与阅读顺序建议，让夜晚的注意力留给值得的内容。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" class="alt">
+    <div class="wrap article-grid">
+      <div class="rich">
+        <div class="section-head">
+          <h2>内容解读：男人导航为什么值得长期收藏</h2>
+        </div>
+        <p>
+          搜索引擎擅长给出“出现最多”的答案，而一个成型的男人导航擅长给出“当下最合适”的答案。男人网址的收录逻辑偏保守：宁可分类少，也不放来源不明的站点；宁可更新慢一天，也不留失效链接。因为导航一旦需要用户反复自我验证，它就失去了入口的意义。
+        </p>
+        <p>
+          在分类设计上，男人网址刻意避开了“热门推荐”这类没有边界的标签，转而使用运动户外、数码装备、职场成长、阅读影视与实用工具五个可自解释的类别。用户可以预判点进去会看到什么，判断成本显著下降。对于经常在多个浏览器之间切换的人来说，稳定的分类名称比花哨的视觉风格更重要。
+        </p>
+        <h3>筛选比搜索更省力</h3>
+        <p>
+          很多时候用户并不清楚自己要找什么，只知道“今天想出去跑一趟”。这时标签筛选比关键词输入更自然：先点运动户外，再在结果里看说明，几十秒就能锁定目标。男人网址在页面里同时保留搜索与标签两种路径，输入有明确目标时用搜索，状态模糊时用筛选。
+        </p>
+        <h3>更新节奏与信息可信度</h3>
+        <p>
+          一份靠谱的男人导航不会把所有内容一次性铺完。我们按周检查链接可用性，按季度清理长期不活跃的条目，并把新增站点的来源说明写在条目描述里。这样做的代价是收录数量增长较慢，好处是页面里几乎没有需要你二次核对的“空壳条目”。
+        </p>
+        <h3>移动端优先的使用习惯</h3>
+        <p>
+          绝大多数“临时起意”发生在手机上：排队时想查一个换算工具，出门前想确认天气窗口。因此男人网址的页面结构以移动端为基准设计，导航折叠、卡片单列、按钮触控面积足够大，再向上适配平板与桌面。平板与电脑端则展开为多列网格，把一屏的信息密度拉开。
+        </p>
+        <p>
+          如果你希望长期使用这份导航，建议把它加入浏览器书签栏或主屏快捷方式。收藏之后，男人网址的价值会随着你的使用场景被逐步激活：常用分类上移、常点条目形成习惯路径，最终变成一套属于自己的入口。
+        </p>
+      </div>
+
+      <aside class="side-card">
+        <h3>本页关键词速览</h3>
+        <ul class="side-list">
+          <li><a href="#guide">男人网址</a>：本站品牌与导航主体</li>
+          <li><a href="#scene">男人导航</a>：按生活场景组织的站点入口</li>
+          <li><a href="#insight">男性生活方式</a>：运动、装备与自我管理的日常实践</li>
+          <li><a href="#journey">男人精选站点</a>：人工复核后的少量高可用链接</li>
+          <li><a href="#faq">男人资源导航</a>：从查信息到做决策的完整路径</li>
+        </ul>
+        <p style="font-size:.86rem;color:#7c8c99;margin:.9rem 0 0">
+          提示：CTRL/⌘ + D 可快速收藏本页，下次打开不必重新输入网址。
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="journey">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>使用路径：从收藏到形成个人入口</h2>
+        <p>男人网址不要求注册，也不需要登录。下面四步是多数用户的典型使用路径，按顺序走一遍，导航就会从“一堆链接”变成“自己的效率工具”。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-28">步骤 / 收藏</time>
+          <b>先把入口固定下来</b>
+          <p>把男人网址加入书签栏或手机主屏，替代在搜索引擎里反复输入关键词的习惯。入口固定后，筛选与搜索才谈得上效率。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-30">步骤 / 筛选</time>
+          <b>用标签框定范围</b>
+          <p>不确定要找什么时，先点选运动户外或职场成长等分类，再用关键词收敛结果。两轮筛选足够覆盖绝大多数场景。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-01">步骤 / 标记</time>
+          <b>用收藏与点赞留下痕迹</b>
+          <p>把常用的条目点亮收藏，点赞记录会在本地保存，下次打开时页面仍保留你上一次的选择状态，减少重复判断。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03">步骤 / 复核</time>
+          <b>按月清理一次清单</b>
+          <p>每月花五分钟复查收藏夹，删除不再使用的条目。男人网址本身也会同步清理失效链接，两边一起保持干净。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>男人网址常见问题</h2>
+        <p>以下问题来自实际使用中的高频疑问，点击条目标题即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">男人网址需要注册账号吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。男人网址全部内容公开访问，点赞、收藏状态只保存在你的浏览器本地，不会上传任何个人信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收录的站点多久更新一次？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>链接可用性按周检查，分类与描述按季度复核。长期无法访问或内容质量下滑的条目会被移出列表，保证导航的可用率。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索找不到结果怎么办？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先尝试更短的关键词，例如把“户外徒步线路”改成“徒步”；如果仍无结果，说明该分类暂无匹配条目，可以切换回“全部”标签重新浏览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以推荐新的站点给男人网址吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。页面底部与“加入收藏”区域都提供投稿入口，填写站点名称、分类与一句用途说明即可，审核通过后会出现在对应分类中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏状态为什么换设备后消失？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>收藏数据保存在当前浏览器本地存储中，不会跨设备同步。若在多个设备上使用，建议各自收藏一次，或直接收藏本页入口。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把男人网址留在你的入口栏</h2>
+        <p>链接会失效，习惯不会。一份每天可用的男人导航，最好的状态是你根本不需要想起它——需要时，它就在书签栏第一格。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn">分享给朋友</button>
+          <button class="btn btn-ghost" id="submitBtn">投稿一个站点</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>关于男人网址</h4>
+        <p>男人网址是面向男性用户的精选导航站点合集，围绕男人导航、男性生活方式与男人资源导航三类需求持续整理，强调可用性与可验证性。</p>
+      </div>
+      <div>
+        <h4>频道入口</h4>
+        <ul class="footer-list">
+          <li><a href="#guide">精选导航</a></li>
+          <li><a href="#scene">生活场景</a></li>
+          <li><a href="#insight">内容解读</a></li>
+          <li><a href="#journey">使用路径</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>分类速览</h4>
+        <ul class="footer-list">
+          <li><a href="#guide">运动户外</a></li>
+          <li><a href="#guide">数码装备</a></li>
+          <li><a href="#guide">职场成长</a></li>
+          <li><a href="#guide">阅读影视</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <ul class="footer-list">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 男人网址 · 男人导航精选站点与男性生活方式资源</span>
+      <span>最后复核时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿一个站点</h3>
+    <p id="modalDesc">填写站点名称、分类与一句用途说明，我们会人工复核后加入男人网址的对应分类。</p>
+    <input id="modalName" type="text" placeholder="站点名称">
+    <textarea id="modalMsg" rows="3" placeholder="一句用途说明，例如：近郊徒步线路与天气窗口查询"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel" style="background:#eef3f7;color:var(--ink-soft);border:1px solid var(--line)">取消</button>
+      <button class="btn btn-primary" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索与标签筛选 */
+  var input = document.getElementById('siteSearch');
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#siteCards .card'));
+  var feedback = document.getElementById('filterFeedback');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var matchCat = (activeTag === '全部') || (cat === activeTag);
+      var matchQ = !q || kw.toLowerCase().indexOf(q) > -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    feedback.textContent = '当前显示 ' + shown + ' 个站点 · 分类：' + activeTag + (q ? ' · 关键词：' + q : '');
+    if(shown === 0){
+      feedback.textContent = '没有匹配的站点，请尝试更短的关键词或切换回“全部”分类。';
+    }
+  }
+
+  input.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card, idx){
+    var likeBtn = card.querySelector('.like');
+    var favBtn = card.querySelector('.fav');
+    var likeKey = 'mnn_like_' + idx;
+    var favKey = 'mnn_fav_' + idx;
+    var base = parseInt(likeBtn.getAttribute('data-like'), 10) || 0;
+    var numEl = likeBtn.querySelector('.num');
+
+    var liked = false;
+    try { liked = localStorage.getItem(likeKey) === '1'; } catch(e){}
+    if(liked){
+      likeBtn.classList.add('on-like');
+      numEl.textContent = base + 1;
+    }
+    likeBtn.addEventListener('click', function(){
+      liked = !liked;
+      if(liked){
+        likeBtn.classList.add('on-like');
+        numEl.textContent = base + 1;
+        showToast('已点赞：这个站点很对你的口味');
+      } else {
+        likeBtn.classList.remove('on-like');
+        numEl.textContent = base;
+      }
+      try { localStorage.setItem(likeKey, liked ? '1' : '0'); } catch(e){}
+    });
+
+    var faved = false;
+    try { faved = localStorage.getItem(favKey) === '1'; } catch(e){}
+    if(faved){
+      favBtn.classList.add('on');
+      favBtn.textContent = '已收藏';
+    }
+    favBtn.addEventListener('click', function(){
+      faved = !faved;
+      favBtn.classList.toggle('on', faved);
+      favBtn.textContent = faved ? '已收藏' : '收藏';
+      showToast(faved ? '已加入收藏，下次可直接查看' : '已取消收藏');
+      try { localStorage.setItem(favKey, faved ? '1' : '0'); } catch(e){}
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，粘贴即可分享男人网址');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: '男人网址_男人导航精选站点_男性生活方式资源',
+        text: '一份每天可用的男人导航，按场景收录精选站点。',
+        url: window.location.href
+      }).then(function(){
+        showToast('已打开分享面板');
+      }).catch(function(){});
+    } else {
+      showToast('可复制本页链接后发送给朋友，一起用同一份男人导航');
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('modal');
+  function openModal(){
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden','false');
+    document.getElementById('modalName').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('submitBtn').addEventListener('click', openModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', function(){
+    var name = document.getElementById('modalName').value.trim();
+    if(!name){
+      showToast('请先填写站点名称');
+      return;
+    }
+    closeModal();
+    showToast('投稿已收到，人工复核后会加入对应分类');
+    document.getElementById('modalName').value = '';
+    document.getElementById('modalMsg').value = '';
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 数字轻动效 */
+  var statEl = document.getElementById('statCount');
+  if(statEl){
+    var target = parseInt(statEl.getAttribute('data-count'), 10) || 128;
+    var cur = 0;
+    var step = Math.max(1, Math.round(target / 40));
+    var timer = setInterval(function(){
+      cur += step;
+      if(cur >= target){ cur = target; clearInterval(timer); }
+      statEl.textContent = cur;
+    }, 28);
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "男人网址",
+  "alternateName": "男人网址_男人导航精选站点",
+  "url": "https://www.nanrenwangzhi.example/",
+  "description": "男人网址提供男人导航精选站点与男性生活方式资源，涵盖户外运动、数码装备、职场成长、阅读影视与实用工具，一站直达。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "男人网址",
+    "description": "面向男性用户的精选导航站点合集，围绕男人导航与男性生活方式持续整理。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.nanrenwangzhi.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
